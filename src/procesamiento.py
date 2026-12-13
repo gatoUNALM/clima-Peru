@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 import pandas as pd
 
@@ -52,6 +53,29 @@ def cargar_y_tabular_datos(ruta_archivo: Path) -> pd.DataFrame:
     # Unimos las 14 tablas en un solo DataFrame
     df_completo = pd.concat(tablas_ciudades, ignore_index=True)
     return df_completo
+
+
+def validar_formato_fecha(df: pd.DataFrame) -> pd.DataFrame:
+    """Valida el formato de fecha y hora mediante una expresion regular."""
+
+    patron = re.compile(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}"
+    )
+
+    fechas_validas = df["fecha_hora"].astype(str).str.fullmatch(
+        patron
+    )
+
+    invalidas = (~fechas_validas).sum()
+
+    print(f"Fechas con formato valido: {fechas_validas.sum()}")
+    print(f"Fechas con formato invalido: {invalidas}")
+
+    return df.loc[fechas_validas].copy()
+
+
+
+
 
 
 def agregar_columnas_tiempo(df: pd.DataFrame) -> pd.DataFrame:
@@ -180,6 +204,8 @@ def main():
     df = cargar_y_tabular_datos(RUTA_JSON)
     print(f"✔ Datos cargados: {len(df):,} registros en total.")
 
+    df = validar_formato_fecha(df)
+    
     # 2. Crear columnas fecha, hora y dia_semana
     df = agregar_columnas_tiempo(df)
 
