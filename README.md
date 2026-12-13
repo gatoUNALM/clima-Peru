@@ -127,7 +127,32 @@ Instalar Jupyter:
 
 ### Obtención de datos
 
-    python -m src.obtencion
+    
+### Obtención de datos históricos
+
+    python -m src.obtencion --modo historico --inicio 2026-09-01 --fin 2026-11-30
+
+### Obtención de pronósticos
+
+    python -m src.obtencion --modo pronostico
+
+### Parámetros disponibles
+
+| Parámetro | Descripción |
+|---|---|
+| --modo | Histórico o pronóstico |
+| --inicio | Fecha inicial del análisis histórico |
+| --fin | Fecha final del análisis histórico |
+| --ciudades | Ciudades que se desean consultar |
+
+Para consultar todas las opciones disponibles:
+
+    python -m src.obtencion --help
+
+El notebook principal utiliza el archivo JSON histórico
+almacenado en el repositorio, por lo que no requiere
+realizar una nueva consulta a la API.
+
 
 ### Procesamiento de datos
 
