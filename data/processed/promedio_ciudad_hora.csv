@@ -1,0 +1,337 @@
+﻿region,departamento,ciudad,hora,sensacion_promedio,temperatura_promedio,precipitacion_promedio,viento_promedio,pct_horas_riesgo
+Costa,Ica,Ica,0,20.7,19.43,0.0,5.83,0.0
+Costa,Ica,Ica,1,20.33,19.0,0.0,5.49,0.0
+Costa,Ica,Ica,2,19.86,18.51,0.01,5.41,0.0
+Costa,Ica,Ica,3,19.44,18.09,0.0,5.38,0.0
+Costa,Ica,Ica,4,19.07,17.73,0.0,5.44,0.0
+Costa,Ica,Ica,5,18.81,17.47,0.01,5.39,0.0
+Costa,Ica,Ica,6,18.73,17.41,0.01,5.59,0.0
+Costa,Ica,Ica,7,19.91,18.49,0.01,4.81,0.0
+Costa,Ica,Ica,8,22.0,20.58,0.0,4.63,0.0
+Costa,Ica,Ica,9,24.65,23.19,0.0,5.1,0.0
+Costa,Ica,Ica,10,27.62,25.58,0.01,6.21,15.4
+Costa,Ica,Ica,11,30.16,27.68,0.0,7.47,33.0
+Costa,Ica,Ica,12,31.98,29.42,0.0,8.8,51.6
+Costa,Ica,Ica,13,32.68,30.62,0.0,11.33,60.4
+Costa,Ica,Ica,14,32.29,31.04,0.0,13.69,56.0
+Costa,Ica,Ica,15,30.59,30.45,0.0,16.02,36.3
+Costa,Ica,Ica,16,28.6,29.22,0.01,16.24,13.2
+Costa,Ica,Ica,17,27.31,27.5,0.01,13.65,7.7
+Costa,Ica,Ica,18,25.48,25.32,0.0,12.01,0.0
+Costa,Ica,Ica,19,24.9,24.31,0.01,9.75,0.0
+Costa,Ica,Ica,20,23.62,22.89,0.0,8.99,0.0
+Costa,Ica,Ica,21,22.79,21.82,0.0,7.59,0.0
+Costa,Ica,Ica,22,22.1,20.96,0.0,6.69,0.0
+Costa,Ica,Ica,23,21.42,20.21,0.0,6.3,0.0
+Costa,La Libertad,Trujillo,0,26.26,23.7,0.0,10.19,0.0
+Costa,La Libertad,Trujillo,1,26.34,23.69,0.0,10.22,0.0
+Costa,La Libertad,Trujillo,2,26.25,23.46,0.01,9.04,0.0
+Costa,La Libertad,Trujillo,3,26.16,23.31,0.02,8.54,0.0
+Costa,La Libertad,Trujillo,4,26.08,23.21,0.02,8.34,0.0
+Costa,La Libertad,Trujillo,5,26.01,23.17,0.01,8.41,0.0
+Costa,La Libertad,Trujillo,6,25.94,23.17,0.01,8.61,0.0
+Costa,La Libertad,Trujillo,7,26.4,23.71,0.01,9.2,0.0
+Costa,La Libertad,Trujillo,8,27.1,24.52,0.03,9.09,0.0
+Costa,La Libertad,Trujillo,9,27.92,25.47,0.02,9.62,2.2
+Costa,La Libertad,Trujillo,10,28.33,25.94,0.0,12.16,2.2
+Costa,La Libertad,Trujillo,11,28.83,26.05,0.0,14.35,3.3
+Costa,La Libertad,Trujillo,12,29.44,26.22,0.0,15.07,12.1
+Costa,La Libertad,Trujillo,13,29.75,26.49,0.0,16.02,17.6
+Costa,La Libertad,Trujillo,14,29.33,26.02,0.0,14.03,15.4
+Costa,La Libertad,Trujillo,15,28.67,25.86,0.0,13.21,8.8
+Costa,La Libertad,Trujillo,16,27.45,25.38,0.0,13.13,0.0
+Costa,La Libertad,Trujillo,17,26.9,24.75,0.0,12.68,0.0
+Costa,La Libertad,Trujillo,18,26.56,24.18,0.0,12.15,0.0
+Costa,La Libertad,Trujillo,19,26.68,24.27,0.0,12.78,0.0
+Costa,La Libertad,Trujillo,20,26.81,24.2,0.03,10.92,0.0
+Costa,La Libertad,Trujillo,21,26.74,24.17,0.02,10.63,0.0
+Costa,La Libertad,Trujillo,22,26.57,24.04,0.01,10.77,0.0
+Costa,La Libertad,Trujillo,23,26.47,23.92,0.01,10.47,0.0
+Costa,Lambayeque,Chiclayo,0,27.12,24.12,0.01,11.14,0.0
+Costa,Lambayeque,Chiclayo,1,27.21,24.17,0.01,10.81,0.0
+Costa,Lambayeque,Chiclayo,2,27.07,23.92,0.04,10.02,0.0
+Costa,Lambayeque,Chiclayo,3,27.05,23.81,0.04,9.31,0.0
+Costa,Lambayeque,Chiclayo,4,27.02,23.72,0.02,8.71,0.0
+Costa,Lambayeque,Chiclayo,5,26.97,23.67,0.02,8.45,0.0
+Costa,Lambayeque,Chiclayo,6,26.9,23.62,0.02,8.38,0.0
+Costa,Lambayeque,Chiclayo,7,27.27,24.26,0.03,9.59,0.0
+Costa,Lambayeque,Chiclayo,8,28.48,25.66,0.04,9.95,6.6
+Costa,Lambayeque,Chiclayo,9,29.73,27.16,0.03,10.98,20.9
+Costa,Lambayeque,Chiclayo,10,30.5,28.1,0.03,13.32,28.6
+Costa,Lambayeque,Chiclayo,11,31.2,28.71,0.03,15.92,38.5
+Costa,Lambayeque,Chiclayo,12,31.86,29.21,0.01,16.97,46.2
+Costa,Lambayeque,Chiclayo,13,32.0,29.19,0.0,17.09,50.5
+Costa,Lambayeque,Chiclayo,14,31.33,28.78,0.0,18.27,40.7
+Costa,Lambayeque,Chiclayo,15,30.48,28.32,0.0,18.37,24.2
+Costa,Lambayeque,Chiclayo,16,29.06,27.46,0.0,18.01,12.1
+Costa,Lambayeque,Chiclayo,17,28.03,26.31,0.0,17.51,1.1
+Costa,Lambayeque,Chiclayo,18,27.02,25.07,0.04,16.6,1.1
+Costa,Lambayeque,Chiclayo,19,27.02,24.79,0.04,15.49,1.1
+Costa,Lambayeque,Chiclayo,20,26.98,24.56,0.06,14.49,1.1
+Costa,Lambayeque,Chiclayo,21,27.1,24.48,0.04,13.51,0.0
+Costa,Lambayeque,Chiclayo,22,27.16,24.38,0.01,12.67,0.0
+Costa,Lambayeque,Chiclayo,23,27.22,24.29,0.01,11.8,0.0
+Costa,Lima,Lima,0,23.25,21.75,0.01,12.3,0.0
+Costa,Lima,Lima,1,23.47,21.73,0.02,10.79,0.0
+Costa,Lima,Lima,2,23.28,21.52,0.04,10.53,0.0
+Costa,Lima,Lima,3,23.21,21.4,0.04,10.02,0.0
+Costa,Lima,Lima,4,23.11,21.31,0.02,9.82,0.0
+Costa,Lima,Lima,5,23.06,21.25,0.01,9.59,0.0
+Costa,Lima,Lima,6,23.06,21.25,0.01,9.41,0.0
+Costa,Lima,Lima,7,23.91,21.89,0.01,8.3,0.0
+Costa,Lima,Lima,8,24.76,22.88,0.03,8.75,0.0
+Costa,Lima,Lima,9,25.67,23.97,0.03,9.94,0.0
+Costa,Lima,Lima,10,26.51,24.55,0.03,12.28,0.0
+Costa,Lima,Lima,11,27.09,24.75,0.01,14.62,0.0
+Costa,Lima,Lima,12,27.51,24.82,0.0,15.44,0.0
+Costa,Lima,Lima,13,27.83,24.96,0.0,14.35,1.1
+Costa,Lima,Lima,14,27.21,24.64,0.01,14.58,0.0
+Costa,Lima,Lima,15,26.29,24.39,0.01,14.47,0.0
+Costa,Lima,Lima,16,25.12,23.96,0.02,14.73,0.0
+Costa,Lima,Lima,17,24.66,23.43,0.02,14.24,0.0
+Costa,Lima,Lima,18,24.12,22.83,0.0,13.85,0.0
+Costa,Lima,Lima,19,24.41,22.93,0.01,13.0,0.0
+Costa,Lima,Lima,20,24.06,22.61,0.01,13.2,0.0
+Costa,Lima,Lima,21,23.91,22.43,0.01,12.97,0.0
+Costa,Lima,Lima,22,23.72,22.23,0.0,12.8,0.0
+Costa,Lima,Lima,23,23.52,22.0,0.01,12.58,0.0
+Costa,Piura,Piura,0,27.46,24.63,0.26,11.37,4.4
+Costa,Piura,Piura,1,27.31,24.5,0.37,11.48,3.3
+Costa,Piura,Piura,2,27.18,24.21,0.35,10.45,2.2
+Costa,Piura,Piura,3,27.15,24.07,0.36,9.66,2.2
+Costa,Piura,Piura,4,27.09,23.93,0.25,9.07,2.2
+Costa,Piura,Piura,5,27.08,23.81,0.11,8.26,2.2
+Costa,Piura,Piura,6,27.06,23.69,0.05,7.52,0.0
+Costa,Piura,Piura,7,27.05,24.07,0.05,10.11,0.0
+Costa,Piura,Piura,8,28.0,25.17,0.09,10.57,1.1
+Costa,Piura,Piura,9,29.45,26.69,0.06,10.36,12.1
+Costa,Piura,Piura,10,31.26,28.24,0.03,9.3,36.3
+Costa,Piura,Piura,11,32.94,29.54,0.01,8.59,67.0
+Costa,Piura,Piura,12,34.52,30.73,0.01,8.27,90.1
+Costa,Piura,Piura,13,34.89,31.09,0.01,8.7,92.3
+Costa,Piura,Piura,14,35.03,31.77,0.04,9.52,94.5
+Costa,Piura,Piura,15,34.46,31.89,0.12,11.64,87.9
+Costa,Piura,Piura,16,33.06,31.17,0.06,14.31,73.6
+Costa,Piura,Piura,17,31.76,29.95,0.07,15.74,47.3
+Costa,Piura,Piura,18,30.28,28.36,0.12,16.22,18.7
+Costa,Piura,Piura,19,29.37,27.46,0.3,17.17,13.2
+Costa,Piura,Piura,20,28.44,26.48,0.11,16.66,7.7
+Costa,Piura,Piura,21,27.93,25.76,0.1,15.7,1.1
+Costa,Piura,Piura,22,27.7,25.26,0.14,14.15,3.3
+Costa,Piura,Piura,23,27.63,24.93,0.3,12.49,4.4
+Costa,Tumbes,Tumbes,0,30.58,26.02,0.39,7.8,18.7
+Costa,Tumbes,Tumbes,1,30.66,26.1,0.38,7.69,25.3
+Costa,Tumbes,Tumbes,2,30.2,25.78,0.64,7.73,23.1
+Costa,Tumbes,Tumbes,3,29.98,25.58,0.57,6.94,13.2
+Costa,Tumbes,Tumbes,4,29.87,25.42,0.5,6.1,14.3
+Costa,Tumbes,Tumbes,5,29.71,25.26,0.42,5.74,9.9
+Costa,Tumbes,Tumbes,6,29.59,25.12,0.46,5.44,7.7
+Costa,Tumbes,Tumbes,7,30.08,25.8,0.3,5.69,12.1
+Costa,Tumbes,Tumbes,8,31.13,26.82,0.2,5.33,31.9
+Costa,Tumbes,Tumbes,9,32.46,28.15,0.21,5.27,64.8
+Costa,Tumbes,Tumbes,10,33.97,29.29,0.08,7.63,84.6
+Costa,Tumbes,Tumbes,11,34.27,29.42,0.04,12.72,92.3
+Costa,Tumbes,Tumbes,12,33.96,29.08,0.03,15.81,89.0
+Costa,Tumbes,Tumbes,13,34.41,29.34,0.03,15.1,95.6
+Costa,Tumbes,Tumbes,14,33.66,28.91,0.05,15.41,83.5
+Costa,Tumbes,Tumbes,15,32.63,28.64,0.07,15.7,67.0
+Costa,Tumbes,Tumbes,16,31.44,28.16,0.15,15.17,38.5
+Costa,Tumbes,Tumbes,17,30.99,27.55,0.21,13.94,33.0
+Costa,Tumbes,Tumbes,18,30.61,26.84,0.24,12.3,25.3
+Costa,Tumbes,Tumbes,19,31.14,26.99,0.39,11.35,38.5
+Costa,Tumbes,Tumbes,20,30.95,26.64,0.23,10.59,30.8
+Costa,Tumbes,Tumbes,21,30.95,26.47,0.49,9.47,34.1
+Costa,Tumbes,Tumbes,22,30.89,26.34,0.6,8.86,36.3
+Costa,Tumbes,Tumbes,23,30.77,26.21,0.54,8.35,28.6
+Selva,Loreto,Iquitos,0,31.54,25.73,0.1,3.88,42.9
+Selva,Loreto,Iquitos,1,31.12,25.55,0.13,4.28,31.9
+Selva,Loreto,Iquitos,2,30.75,25.23,0.15,3.76,18.7
+Selva,Loreto,Iquitos,3,30.45,25.03,0.18,3.96,15.4
+Selva,Loreto,Iquitos,4,30.23,24.86,0.17,4.0,13.2
+Selva,Loreto,Iquitos,5,29.98,24.7,0.14,4.31,7.7
+Selva,Loreto,Iquitos,6,30.07,24.76,0.2,4.43,9.9
+Selva,Loreto,Iquitos,7,31.13,25.64,0.21,4.89,39.6
+Selva,Loreto,Iquitos,8,32.43,26.81,0.69,4.81,65.9
+Selva,Loreto,Iquitos,9,33.63,27.99,0.51,5.23,84.6
+Selva,Loreto,Iquitos,10,35.28,29.05,0.47,5.05,85.7
+Selva,Loreto,Iquitos,11,36.73,30.02,0.26,4.88,89.0
+Selva,Loreto,Iquitos,12,37.71,30.7,0.31,4.98,94.5
+Selva,Loreto,Iquitos,13,37.37,31.12,0.57,4.81,93.4
+Selva,Loreto,Iquitos,14,36.59,30.55,0.61,5.36,92.3
+Selva,Loreto,Iquitos,15,35.26,29.95,0.53,4.96,93.4
+Selva,Loreto,Iquitos,16,34.51,29.24,0.43,4.57,90.1
+Selva,Loreto,Iquitos,17,33.79,28.05,0.39,4.58,85.7
+Selva,Loreto,Iquitos,18,33.13,26.97,0.22,3.43,79.1
+Selva,Loreto,Iquitos,19,33.31,27.22,0.33,4.22,82.4
+Selva,Loreto,Iquitos,20,32.81,26.8,0.25,4.06,75.8
+Selva,Loreto,Iquitos,21,32.48,26.52,0.12,4.08,68.1
+Selva,Loreto,Iquitos,22,32.15,26.24,0.11,4.05,60.4
+Selva,Loreto,Iquitos,23,31.81,25.95,0.13,3.99,46.2
+Selva,San Martín,Tarapoto,0,28.16,23.68,0.2,3.24,2.2
+Selva,San Martín,Tarapoto,1,28.24,23.59,0.1,2.11,0.0
+Selva,San Martín,Tarapoto,2,27.48,23.15,0.26,3.38,4.4
+Selva,San Martín,Tarapoto,3,27.16,22.9,0.44,3.18,7.7
+Selva,San Martín,Tarapoto,4,26.91,22.69,0.27,2.93,3.3
+Selva,San Martín,Tarapoto,5,26.75,22.54,0.29,2.61,2.2
+Selva,San Martín,Tarapoto,6,26.71,22.53,0.27,2.76,4.4
+Selva,San Martín,Tarapoto,7,28.99,24.4,0.29,2.02,11.0
+Selva,San Martín,Tarapoto,8,30.87,26.28,0.15,1.85,33.0
+Selva,San Martín,Tarapoto,9,32.68,28.22,0.12,2.55,63.7
+Selva,San Martín,Tarapoto,10,34.92,29.9,0.12,3.6,87.9
+Selva,San Martín,Tarapoto,11,36.57,31.17,0.15,5.08,91.2
+Selva,San Martín,Tarapoto,12,36.71,31.46,0.33,6.57,92.3
+Selva,San Martín,Tarapoto,13,36.67,32.18,0.39,6.57,93.4
+Selva,San Martín,Tarapoto,14,35.75,31.57,0.35,7.53,93.4
+Selva,San Martín,Tarapoto,15,34.89,31.26,0.29,7.18,92.3
+Selva,San Martín,Tarapoto,16,33.72,30.56,0.18,7.12,86.8
+Selva,San Martín,Tarapoto,17,32.95,29.41,0.16,6.06,81.3
+Selva,San Martín,Tarapoto,18,31.83,27.39,0.05,3.42,52.7
+Selva,San Martín,Tarapoto,19,31.43,26.62,0.03,2.56,34.1
+Selva,San Martín,Tarapoto,20,30.57,25.69,0.05,2.42,16.5
+Selva,San Martín,Tarapoto,21,29.86,25.0,0.03,2.55,3.3
+Selva,San Martín,Tarapoto,22,29.2,24.46,0.03,2.86,1.1
+Selva,San Martín,Tarapoto,23,28.61,24.03,0.12,3.23,1.1
+Selva,Ucayali,Pucallpa,0,30.85,25.69,0.18,5.54,28.6
+Selva,Ucayali,Pucallpa,1,30.49,25.5,0.19,5.84,23.1
+Selva,Ucayali,Pucallpa,2,30.09,25.06,0.26,5.2,17.6
+Selva,Ucayali,Pucallpa,3,29.74,24.76,0.33,5.21,12.1
+Selva,Ucayali,Pucallpa,4,29.43,24.52,0.55,5.13,13.2
+Selva,Ucayali,Pucallpa,5,29.16,24.3,0.63,5.28,12.1
+Selva,Ucayali,Pucallpa,6,29.23,24.3,0.55,4.87,11.0
+Selva,Ucayali,Pucallpa,7,30.87,25.68,0.54,5.01,41.8
+Selva,Ucayali,Pucallpa,8,32.28,27.2,0.36,5.34,65.9
+Selva,Ucayali,Pucallpa,9,33.81,28.8,0.19,6.15,83.5
+Selva,Ucayali,Pucallpa,10,35.56,30.02,0.23,6.75,93.4
+Selva,Ucayali,Pucallpa,11,37.04,31.01,0.2,7.21,89.0
+Selva,Ucayali,Pucallpa,12,37.8,31.6,0.21,7.26,91.2
+Selva,Ucayali,Pucallpa,13,37.59,31.95,0.2,7.14,92.3
+Selva,Ucayali,Pucallpa,14,37.24,31.86,0.25,6.88,91.2
+Selva,Ucayali,Pucallpa,15,36.3,31.73,0.16,6.41,92.3
+Selva,Ucayali,Pucallpa,16,35.15,31.09,0.14,6.83,86.8
+Selva,Ucayali,Pucallpa,17,34.48,29.86,0.22,6.34,84.6
+Selva,Ucayali,Pucallpa,18,33.5,28.32,0.09,5.59,78.0
+Selva,Ucayali,Pucallpa,19,33.01,27.88,0.05,6.38,76.9
+Selva,Ucayali,Pucallpa,20,32.52,27.26,0.02,5.61,71.4
+Selva,Ucayali,Pucallpa,21,32.13,26.83,0.02,5.42,63.7
+Selva,Ucayali,Pucallpa,22,31.71,26.46,0.03,5.51,56.0
+Selva,Ucayali,Pucallpa,23,31.29,26.09,0.05,5.65,45.1
+Sierra,Arequipa,Arequipa,0,12.05,13.73,0.01,2.58,0.0
+Sierra,Arequipa,Arequipa,1,11.27,12.77,0.02,1.53,0.0
+Sierra,Arequipa,Arequipa,2,10.52,12.38,0.01,3.15,1.1
+Sierra,Arequipa,Arequipa,3,9.96,12.01,0.0,3.62,1.1
+Sierra,Arequipa,Arequipa,4,9.49,11.71,0.0,3.75,3.3
+Sierra,Arequipa,Arequipa,5,9.02,11.4,0.0,3.79,6.6
+Sierra,Arequipa,Arequipa,6,9.94,12.47,0.0,4.27,4.4
+Sierra,Arequipa,Arequipa,7,13.27,15.65,0.0,2.94,0.0
+Sierra,Arequipa,Arequipa,8,16.78,19.4,0.0,3.75,0.0
+Sierra,Arequipa,Arequipa,9,19.7,21.62,0.0,6.36,0.0
+Sierra,Arequipa,Arequipa,10,21.56,22.95,0.0,10.65,0.0
+Sierra,Arequipa,Arequipa,11,22.38,23.51,0.0,13.75,0.0
+Sierra,Arequipa,Arequipa,12,22.69,23.87,0.0,15.41,0.0
+Sierra,Arequipa,Arequipa,13,22.65,24.13,0.0,15.03,0.0
+Sierra,Arequipa,Arequipa,14,21.28,23.46,0.0,16.26,0.0
+Sierra,Arequipa,Arequipa,15,19.6,22.47,0.01,15.73,0.0
+Sierra,Arequipa,Arequipa,16,17.53,21.04,0.06,14.52,0.0
+Sierra,Arequipa,Arequipa,17,16.17,19.21,0.01,11.97,0.0
+Sierra,Arequipa,Arequipa,18,15.09,17.31,0.0,7.13,0.0
+Sierra,Arequipa,Arequipa,19,14.7,16.33,0.0,4.01,0.0
+Sierra,Arequipa,Arequipa,20,13.95,15.49,0.0,3.23,0.0
+Sierra,Arequipa,Arequipa,21,13.46,15.01,0.01,2.8,0.0
+Sierra,Arequipa,Arequipa,22,13.11,14.68,0.01,2.66,0.0
+Sierra,Arequipa,Arequipa,23,12.66,14.27,0.0,2.75,0.0
+Sierra,Cajamarca,Cajamarca,0,11.4,11.48,0.02,1.32,0.0
+Sierra,Cajamarca,Cajamarca,1,11.29,11.48,0.02,2.16,0.0
+Sierra,Cajamarca,Cajamarca,2,10.56,10.83,0.05,2.09,0.0
+Sierra,Cajamarca,Cajamarca,3,10.07,10.44,0.03,2.14,0.0
+Sierra,Cajamarca,Cajamarca,4,9.53,10.04,0.02,2.43,0.0
+Sierra,Cajamarca,Cajamarca,5,9.12,9.75,0.01,2.7,0.0
+Sierra,Cajamarca,Cajamarca,6,8.71,9.5,0.0,3.22,2.2
+Sierra,Cajamarca,Cajamarca,7,10.91,11.67,0.01,4.66,0.0
+Sierra,Cajamarca,Cajamarca,8,14.48,15.34,0.01,4.64,0.0
+Sierra,Cajamarca,Cajamarca,9,17.9,18.68,0.0,4.87,0.0
+Sierra,Cajamarca,Cajamarca,10,21.3,21.19,0.01,4.74,0.0
+Sierra,Cajamarca,Cajamarca,11,23.46,23.01,0.05,5.65,0.0
+Sierra,Cajamarca,Cajamarca,12,23.58,23.41,0.17,7.71,1.1
+Sierra,Cajamarca,Cajamarca,13,23.38,23.68,0.46,8.03,4.4
+Sierra,Cajamarca,Cajamarca,14,20.9,21.77,0.55,9.74,5.5
+Sierra,Cajamarca,Cajamarca,15,18.78,19.9,0.55,9.14,2.2
+Sierra,Cajamarca,Cajamarca,16,17.31,18.52,0.41,8.42,2.2
+Sierra,Cajamarca,Cajamarca,17,16.1,17.05,0.31,7.33,2.2
+Sierra,Cajamarca,Cajamarca,18,14.89,15.52,0.17,5.66,0.0
+Sierra,Cajamarca,Cajamarca,19,14.75,14.97,0.12,3.09,0.0
+Sierra,Cajamarca,Cajamarca,20,13.97,14.13,0.04,3.08,0.0
+Sierra,Cajamarca,Cajamarca,21,13.55,13.53,0.03,2.01,0.0
+Sierra,Cajamarca,Cajamarca,22,12.97,12.9,0.01,1.43,0.0
+Sierra,Cajamarca,Cajamarca,23,12.24,12.19,0.02,1.2,0.0
+Sierra,Cusco,Cusco,0,9.09,10.03,0.04,1.45,1.1
+Sierra,Cusco,Cusco,1,8.28,9.32,0.04,2.06,4.4
+Sierra,Cusco,Cusco,2,7.76,8.76,0.05,1.56,5.5
+Sierra,Cusco,Cusco,3,7.36,8.33,0.03,1.38,7.7
+Sierra,Cusco,Cusco,4,6.99,7.97,0.01,1.25,13.2
+Sierra,Cusco,Cusco,5,6.63,7.66,0.02,1.33,16.5
+Sierra,Cusco,Cusco,6,6.92,8.0,0.03,1.71,15.4
+Sierra,Cusco,Cusco,7,8.57,9.76,0.02,2.39,3.3
+Sierra,Cusco,Cusco,8,11.27,12.64,0.02,2.44,0.0
+Sierra,Cusco,Cusco,9,14.63,15.44,0.03,3.12,0.0
+Sierra,Cusco,Cusco,10,17.26,17.56,0.06,4.59,0.0
+Sierra,Cusco,Cusco,11,18.93,19.16,0.1,6.65,0.0
+Sierra,Cusco,Cusco,12,19.55,20.05,0.13,8.14,0.0
+Sierra,Cusco,Cusco,13,19.33,20.43,0.23,9.45,3.3
+Sierra,Cusco,Cusco,14,18.57,20.33,0.13,10.57,0.0
+Sierra,Cusco,Cusco,15,16.92,19.57,0.15,10.97,1.1
+Sierra,Cusco,Cusco,16,15.28,18.58,0.1,10.77,0.0
+Sierra,Cusco,Cusco,17,13.9,16.97,0.05,9.85,0.0
+Sierra,Cusco,Cusco,18,12.49,14.79,0.05,6.88,0.0
+Sierra,Cusco,Cusco,19,12.38,14.25,0.05,4.79,0.0
+Sierra,Cusco,Cusco,20,11.59,13.12,0.1,3.37,0.0
+Sierra,Cusco,Cusco,21,10.85,12.16,0.09,2.64,1.1
+Sierra,Cusco,Cusco,22,10.25,11.37,0.08,1.96,1.1
+Sierra,Cusco,Cusco,23,9.66,10.66,0.07,1.7,1.1
+Sierra,Junín,Huancayo,0,8.46,9.63,0.03,2.29,3.3
+Sierra,Junín,Huancayo,1,7.94,9.24,0.04,2.31,6.6
+Sierra,Junín,Huancayo,2,7.07,8.54,0.05,2.78,14.3
+Sierra,Junín,Huancayo,3,6.47,8.02,0.05,2.88,23.1
+Sierra,Junín,Huancayo,4,6.01,7.58,0.05,2.69,31.9
+Sierra,Junín,Huancayo,5,5.61,7.2,0.05,2.53,39.6
+Sierra,Junín,Huancayo,6,5.74,7.32,0.04,2.62,35.2
+Sierra,Junín,Huancayo,7,8.9,10.24,0.04,2.93,3.3
+Sierra,Junín,Huancayo,8,10.78,12.39,0.1,4.83,0.0
+Sierra,Junín,Huancayo,9,13.15,14.42,0.1,5.81,0.0
+Sierra,Junín,Huancayo,10,15.86,16.45,0.12,6.49,1.1
+Sierra,Junín,Huancayo,11,18.29,18.42,0.13,6.56,0.0
+Sierra,Junín,Huancayo,12,20.05,20.02,0.13,6.01,0.0
+Sierra,Junín,Huancayo,13,20.62,20.74,0.11,5.93,0.0
+Sierra,Junín,Huancayo,14,20.23,20.86,0.23,6.37,3.3
+Sierra,Junín,Huancayo,15,19.09,20.54,0.24,6.76,2.2
+Sierra,Junín,Huancayo,16,16.91,19.37,0.3,7.12,4.4
+Sierra,Junín,Huancayo,17,15.46,17.85,0.3,6.83,2.2
+Sierra,Junín,Huancayo,18,13.76,15.55,0.18,5.23,0.0
+Sierra,Junín,Huancayo,19,12.9,14.34,0.2,4.47,1.1
+Sierra,Junín,Huancayo,20,11.85,13.04,0.11,3.58,1.1
+Sierra,Junín,Huancayo,21,10.94,11.99,0.08,2.95,0.0
+Sierra,Junín,Huancayo,22,10.1,11.08,0.09,2.38,1.1
+Sierra,Junín,Huancayo,23,9.29,10.33,0.04,2.18,0.0
+Sierra,Puno,Puno,0,3.83,6.47,0.06,4.29,59.3
+Sierra,Puno,Puno,1,2.81,5.58,0.05,4.27,74.7
+Sierra,Puno,Puno,2,2.27,5.07,0.03,3.96,79.1
+Sierra,Puno,Puno,3,1.79,4.63,0.03,3.88,83.5
+Sierra,Puno,Puno,4,1.33,4.24,0.05,3.98,90.1
+Sierra,Puno,Puno,5,1.04,4.01,0.03,4.09,91.2
+Sierra,Puno,Puno,6,2.23,5.28,0.02,4.9,75.8
+Sierra,Puno,Puno,7,5.2,8.25,0.01,4.76,49.5
+Sierra,Puno,Puno,8,8.02,11.03,0.01,5.34,11.0
+Sierra,Puno,Puno,9,10.74,13.1,0.02,7.96,0.0
+Sierra,Puno,Puno,10,13.08,14.79,0.06,9.65,1.1
+Sierra,Puno,Puno,11,15.07,16.3,0.05,10.56,0.0
+Sierra,Puno,Puno,12,15.93,17.17,0.04,11.63,0.0
+Sierra,Puno,Puno,13,15.49,17.29,0.05,12.98,0.0
+Sierra,Puno,Puno,14,14.64,17.19,0.1,13.36,0.0
+Sierra,Puno,Puno,15,12.71,16.35,0.14,14.5,3.3
+Sierra,Puno,Puno,16,10.59,15.06,0.15,15.09,1.1
+Sierra,Puno,Puno,17,9.42,13.57,0.18,13.82,4.4
+Sierra,Puno,Puno,18,8.3,11.66,0.17,10.14,6.6
+Sierra,Puno,Puno,19,7.77,10.98,0.19,9.44,11.0
+Sierra,Puno,Puno,20,6.74,9.89,0.15,8.66,22.0
+Sierra,Puno,Puno,21,6.12,8.94,0.14,6.43,33.0
+Sierra,Puno,Puno,22,5.36,8.06,0.11,5.39,44.0
+Sierra,Puno,Puno,23,4.63,7.24,0.05,4.6,51.6
